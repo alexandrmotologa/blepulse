@@ -35,7 +35,7 @@ BLEPulse is a native Android Bluetooth Low Energy (BLE 5.x) diagnostics suite, G
 
 ## Detailed Task Breakdown
 
-- [x] Phase 0: Project Inception & Portfolio Registry (mtlg-site / mtlglabs-space)
+- [x] Phase 0: Project Inception & Portfolio Registry
 - [x] Task 1: Repository Foundation, Gradle Build Configuration & CI Setup
   - [x] Subtask 1.1: Root build.gradle.kts, settings.gradle.kts, app/build.gradle.kts with Compose & Kotlin 2.0
   - [x] Subtask 1.2: AndroidManifest.xml with modern BLE permissions (API 31-35)
